@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 
 // Configure Axios base URL
-const API_BASE_URL = 'http://localhost:8000';
+const API_BASE_URL = 'https://student-ai-assistent-wo8x.onrender.com';
 axios.defaults.baseURL = API_BASE_URL;
 
 const Login = () => {

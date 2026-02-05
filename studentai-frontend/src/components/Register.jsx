@@ -95,7 +95,7 @@ const Register = () => {
     }));
   };
 // Configure Axios base URL
-const API_BASE_URL = 'http://localhost:8000';
+const API_BASE_URL = 'https://student-ai-assistent-wo8x.onrender.com';
 axios.defaults.baseURL = API_BASE_URL;
 
  const validateForm = () => {
@@ -131,8 +131,8 @@ const handleSubmit = async (e) => {
   try {
     const endpoint =
       selectedRole === 'student'
-        ? 'http://localhost:8000/register/student'
-        : 'http://localhost:8000/register/teacher';
+        ? 'https://student-ai-assistent-wo8x.onrender.com/register/student'
+        : 'https://student-ai-assistent-wo8x.onrender.com/register/teacher';
 
     let payload;
 
